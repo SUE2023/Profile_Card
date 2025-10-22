@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keyward" content="Sewe, Sue">
+  <meta name="description" content="Sew profilepage">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <main>
+    <article class="profile-card" data-testid="test-profile-card">
+      <header>
+        <h2 data-testid="test-user-name">Susan Sewe</h2>
+      </header>
+
+      <figure>
+		<img src="Sue.png" alt="Profile photo of Susan Sewe" data-testid="test-user-avatar" width="150" />
+		<figcaption>Profile Picture</figcaption>
+		</figure>
+
+      <p data-testid="test-user-bio">
+        Passionate software engineer focused on building impactful applications
+        for Africa. Skilled in Python, JavaScript, Flask, and modern web tech.
+      </p>
+
+      <p>
+        Current Time (ms): 
+        <span data-testid="test-user-time" id="user-time"></span>
+      </p>
+
+      <nav aria-label="Social Links">
+        <ul class="social-links" data-testid="test-user-social-links">
+          <li><a href="https://x.com/sewe_susan" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
+          <li><a href="https://linkedin.com/in/sewe-susan" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+          <li><a href="https://github.com/SUE2023 " target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
+        </ul>
+      </nav>
+
+      <section>
+        <h3>Hobbies</h3>
+        <ul data-testid="test-user-hobbies">
+          <li>Coding</li>
+          <li>Writing</li>
+          <li>Exploring tech communities</li>
+		  <li>Singing</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Dislikes</h3>
+        <ul data-testid="test-user-dislikes">
+          <li>Procrastination</li>
+          <li>Poor documentation</li>
+          <li>Unreliable Wi-Fi</li>
+		  <li>Poor Communication</li>
+        </ul>
+      </section>
+	  
+	  <header>
+	  <nav>
+		<ul class="nav-links">
+		  <li><a href="index.html" data-testid="test-nav-home">Home</a></li>
+		  <li><a href="about.html" data-testid="test-nav-about">About</a></li>
+		  <li><a href="contact.html" data-testid="test-nav-contact">Contact</a></li>
+		</ul>
+	  </nav>
+	</header>
+
+    </article>
+	
+  </main>
+
+  <script src="scripts/script.js"></script>
+</body>
+
+</html>
