@@ -1,0 +1,139 @@
+/* General page setup */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 2rem;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Profile card layout */
+.profile-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  max-width:1500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Avatar styling */
+.profile-card figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+
+.profile-card img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Name & Bio */
+.profile-card h2 {
+  text-align: center;
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.profile-card p {
+  text-align: center;
+  color: #555;
+}
+
+/* Social links */
+.social-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0;
+  margin: 0.5rem 0;
+}
+
+.social-links a {
+  text-decoration: none;
+  color: #0077b5;
+  font-weight: bold;
+}
+
+.social-links a:focus {
+  outline: 2px solid #0077b5;
+  border-radius: 4px;
+}
+
+/* Hobbies & dislikes */
+section {
+  text-align: left;
+}
+
+section h3 {
+  color: #222;
+  margin-bottom: 0.3rem;
+}
+
+section ul {
+  list-style: circle;
+  padding-left: 1.2rem;
+  color: #444;
+}
+
+/* Responsive layout */
+@media (min-width: 768px) {
+  .profile-card {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .profile-card figure {
+    flex: 1;
+    align-items: center;
+  }
+
+  .profile-card header,
+  .profile-card p,
+  .profile-card nav,
+  section {
+    flex: 2;
+  }
+  
+/* header {
+  background-color: #004080;
+  color: white;
+  padding: 1rem 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+}
+*/
+
