@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="styles/styleCA.css">
+</head>
+<body>
+	<header>
+	  <nav>
+		<ul class="nav-links">
+		  <li><a href="index.html" data-testid="test-nav-home">Home</a></li>
+		  <li><a href="about.html" data-testid="test-nav-about">About</a></li>
+		  <li><a href="contact.html" data-testid="test-nav-contact">Contact</a></li>
+		</ul>
+	  </nav>
+	</header>
+
+  <main>
+    <article class="contact-page">
+      <header>
+        <h2>Contact Us</h2>
+      </header>
+
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" data-testid="test-contact-name" required aria-describedby="error-name">
+          <p id="error-name" data-testid="test-contact-error-name" class="error-msg"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" data-testid="test-contact-email" required aria-describedby="error-email">
+          <p id="error-email" data-testid="test-contact-error-email" class="error-msg"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" data-testid="test-contact-subject" required aria-describedby="error-subject">
+          <p id="error-subject" data-testid="test-contact-error-subject" class="error-msg"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" data-testid="test-contact-message" required aria-describedby="error-message"></textarea>
+          <p id="error-message" data-testid="test-contact-error-message" class="error-msg"></p>
+        </div>
+
+        <button type="submit" data-testid="test-contact-submit">Submit</button>
+        <p id="success-msg" data-testid="test-contact-success" class="success-msg" hidden>
+          Thank you! Your message has been successfully submitted.
+        </p>
+      </form>
+    </article>
+  </main>
+
+  <script src="scriptCA.js"></script>
+</body>
+</html>
